@@ -144,7 +144,7 @@ h5 {
   margin: 0 auto;
   background-color: rgb(67, 49, 0);
   color: white;
-  position: fixed;
+  position: absolute;
   /* top: 3em; */
   z-index: 100;
 }
